@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.8.0/css/bulma.min.css">
+
+  <script defer src="https://use.fontawesome.com/releases/v5.3.1/js/all.js"></script>
+
+
+  <link rel="stylesheet" href="stylesheets/style.css">
+
+  <script defer src="lib/star-wars.js"></script>
+
+  <script defer src="scripts/search.js"></script>
+
+  <title>STAR WARS</title>
+</head>
+
+<body>
+  <header>
+    <div class="column is-3">
+      <h1 class="title">STAR WARS</h1>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="section2">
+    
+     
+        <div id="Block1" class="search mb-4">
+          <div class="select is-large mb-2">
+            <select id="ResourcequerySelect">
+              <option value="people">People</option>
+              <option value="planets">Planets</option>
+              <option value="species">Species</option>
+            </select>
+          </div>
+          <input id="queryInput" class="is-large input" type="text" placeholder="Search...">
+          <button id="byQueryBtn" class="is-large button mt-2">Search</button>
+        </div>
+    
+        <p class="separator has-text-centered">OR</p>
+    
+        
+        <div id="Block2" class="search">
+          <div class="select is-large mb-2">
+            <select id="idResourceSelect">
+              <option value="people">People!</option>
+              <option value="planets">Planets</option>
+              <option value="species">Species</option>
+            </select>
+          </div>
+          <input id="idInput" class="is-large input" type="text" placeholder="Search by ID">
+          <button id="idBtn" class="is-large button mt-2">Search</button>
+        </div>
+    
+      </div>
+    </section>
+
+    <div class="spinnerContainer">
+      <img class="spinner" src="images/dv.png" alt="">
+    </div>
+    <section class="section">
+      <div id="result-container" class="column is-half is-offset-2">
+        <article class="message is-dark">
+          <div class="message-header">
+            <p>Result</p>
+            <button class="delete" aria-label="delete"></button>
+          </div>
+          <div id="seek" class="message-body"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>
+
